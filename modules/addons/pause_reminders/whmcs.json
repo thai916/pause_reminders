@@ -1,0 +1,23 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-addons",
+    "name": "pause_reminders",
+    "license": "AGPL-3.0-only",
+    "category": "billing",
+    "description": {
+        "name": "MD Pause Reminders",
+        "tagline": "Pause invoice payment reminders and optionally protect hosting from automatic suspension.",
+        "short": "Pause invoice payment reminders and optionally protect associated hosting services from automatic suspension until final payment is due.",
+        "long": "Open-source WHMCS addon for agencies that bill project work with an advance payment. Pause payment reminders for one invoice, resume them with a new due date when the project is done, and (experimental) protect selected hosting services through the native Override Auto-Suspend setting. Development preview 0.1: WHMCS runtime compatibility has not yet been verified."
+    },
+    "version": "0.1",
+    "authors": [
+        {
+            "name": "Yak Brains",
+            "homepage": "https://github.com/thai916/pause_reminders"
+        }
+    ],
+    "support": {
+        "homepage": "https://github.com/thai916/pause_reminders/issues"
+    }
+}
